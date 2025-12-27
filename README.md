@@ -102,11 +102,3 @@ In cancer detection context, **Recall is prioritized** over Precision because:
 - False Positive (false alarm) only requires follow-up examination
 
 This model achieves 97.62% Recall with only 1 False Negative out of 42 Malignant cases.
-
-## Author
-
-NIM: 2318069
-
-## License
-
-MIT License
